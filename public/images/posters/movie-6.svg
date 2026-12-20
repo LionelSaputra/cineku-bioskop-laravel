@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#bg6)"/>
+  <circle cx="200" cy="215" r="88" fill="#fde047" fill-opacity="0.9"/>
+  <path d="M0,330 Q100,295 200,325 T400,320 L400,395 L0,395 Z" fill="#38bdf8" fill-opacity="0.35"/>
+  <path d="M0,355 Q120,330 240,355 T400,350 L400,415 L0,415 Z" fill="#0f172a" fill-opacity="0.25"/>
+  <rect x="28" y="28" width="96" height="30" rx="15" fill="#14b8a6" fill-opacity="0.3" stroke="#99f6e4"/>
+  <text x="76" y="48" fill="#f0fdfa" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">COMEDY</text>
+  <rect x="316" y="28" width="56" height="30" rx="15" fill="#0f172a" fill-opacity="0.7" stroke="#99f6e4"/>
+  <text x="344" y="48" fill="#f0fdfa" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="middle">13+</text>
+  <text x="200" y="445" fill="#ccfbf1" font-family="Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="4" text-anchor="middle">KOMEDI KAMPUS</text>
+  <text x="200" y="490" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="800" text-anchor="middle">DOSEN KILLER</text>
+  <text x="200" y="530" fill="#fde047" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="5" text-anchor="middle">LIBURAN</text>
+</svg>
